@@ -2718,9 +2718,31 @@ header h1, .header-titles h1 {
   color: var(--text-secondary);
 }
 
-.native-app .site-info {
+.native-app .site-info,
+.native-app .site-intro,
+.app-container:has(#login-screen[style*="none"]):has(#start-screen[style*="none"]) .site-intro {
   display: none;
 }
+
+.site-intro {
+  width: 100%;
+  max-width: 480px;
+  margin: 28px auto 8px;
+  padding: 22px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  word-break: keep-all;
+  color: var(--text-primary);
+}
+.site-intro h2 { margin-bottom: 8px; font-size: 1.15rem; line-height: 1.4; }
+.site-intro h3 { margin: 22px 0 6px; font-size: 1rem; }
+.site-intro ol, .site-intro ul { padding-left: 20px; }
+.site-intro li { margin-bottom: 6px; }
+.site-intro li strong { display: block; }
+.site-intro a { color: var(--accent, #B8332A); }
 
 /* ========================================
    단어 카드 뒤집기 (앞면: 단어 / 뒷면: 예문)
